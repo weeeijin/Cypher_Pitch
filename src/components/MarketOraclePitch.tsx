@@ -609,7 +609,7 @@ const CypherPitch: React.FC = () => {
                 </div>
                 <div className="arch-card mini">
                   <div className="card-badge finder">THE FINDER</div>
-                  <h4>Tavily Search</h4>
+                  <h4>Apify Search</h4>
                   <p>Real-time news aggregation</p>
                 </div>
                 <div className="arch-card mini">
